@@ -1,11 +1,12 @@
 package main
 
 import (
-	"AuthLab/internal/handler"
-	"AuthLab/internal/repository"
-	"AuthLab/internal/service"
 	"log"
 	"net/http"
+
+	"github.com/tkhndk/AuthLab/internal/handler"
+	"github.com/tkhndk/AuthLab/internal/repository"
+	"github.com/tkhndk/AuthLab/internal/service"
 )
 
 func main() {
@@ -18,6 +19,9 @@ func main() {
 		Addr:    "localhost:8080",
 		Handler: router,
 	}
+
+	log.Printf("Gin сервер працює на http://localhost%s", server.Addr)
+
 	if err := server.ListenAndServe(); err != nil {
 		log.Fatal("Error: ", err)
 	}

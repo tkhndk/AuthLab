@@ -1,6 +1,6 @@
 package service
 
-import "AuthLab/internal/repository"
+import "github.com/tkhndk/AuthLab/internal/repository"
 
 type Service struct {
 	repo *repository.Repository

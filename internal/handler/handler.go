@@ -1,6 +1,6 @@
 package handler
 
-import "AuthLab/internal/service"
+import "github.com/tkhndk/AuthLab/internal/service"
 
 type Handler struct {
 	service *service.Service
