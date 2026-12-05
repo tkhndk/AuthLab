@@ -6,7 +6,7 @@ type Handler struct {
 	service *service.Service
 }
 
-func NewService(service *service.Service) *Handler {
+func NewHandler(service *service.Service) *Handler {
 	return &Handler{
 		service: service,
 	}
